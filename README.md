@@ -60,7 +60,7 @@ The `/design` folder contains an example dashboard built using this skill:
 - `styles.css` - Complete design system with CSS custom properties
 - `script.js` - Interactive functionality
 
-[Live Demo](https://lovropodobnik.github.io/refactoring-ui-skill/design/) (after GitHub Pages is enabled)
+[Live Demo](https://lovropodobnik.github.io/refactoring-ui-skill/design/)
 
 ## Credits
 
