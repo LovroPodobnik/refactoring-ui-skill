@@ -1,0 +1,20 @@
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local Claude settings (keep skills, ignore local config)
+.claude/settings.local.json
+
+# Docs folder (personal notes)
+Docs/
